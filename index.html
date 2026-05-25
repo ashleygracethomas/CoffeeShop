@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aura Black Roasters — Luxury Coffee</title>
+  <meta name="description" content="Born from the finest beans. Aura Black Roasters — where artistry meets the perfect cup." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Favicon placeholder -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>" />
+</head>
+<body>
+
+<!-- ════════════════════════════════════════════════════════════
+     PRELOADER
+════════════════════════════════════════════════════════════ -->
+<div id="preloader">
+  <div class="preloader-logo">Aura Black</div>
+  <div class="preloader-bar">
+    <div class="preloader-fill"></div>
+  </div>
+  <div class="preloader-pct">0%</div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════
+     CUSTOM CURSOR
+════════════════════════════════════════════════════════════ -->
+<div class="cursor"></div>
+<div class="cursor-follower"></div>
+
+<!-- ════════════════════════════════════════════════════════════
+     HEADER
+════════════════════════════════════════════════════════════ -->
+<header>
+  <a href="#" class="logo">
+    <span class="logo-main">Aura Black</span>
+    <span class="logo-sub">Roasters · Est. 2018</span>
+  </a>
+
+  <nav>
+    <a href="#about">Our Story</a>
+    <a href="#products">Collection</a>
+    <a href="#process">Craft</a>
+    <a href="#origins">Origins</a>
+    <a href="#order" class="nav-cta">Order Now</a>
+  </nav>
+
+  <div class="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </div>
+</header>
+
+<!-- Mobile menu -->
+<div class="mobile-menu">
+  <a href="#about">Our Story</a>
+  <a href="#products">Collection</a>
+  <a href="#process">Craft</a>
+  <a href="#origins">Origins</a>
+  <a href="#order">Order Now</a>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════
+     HERO — SCROLL FILM
+════════════════════════════════════════════════════════════ -->
+<div class="hero-sticky-wrapper">
+  <div class="hero-sticky">
+
+    <!-- Canvas: frame-by-frame animation renders here -->
+    <canvas id="heroCanvas"></canvas>
+
+    <!-- Vignette overlay -->
+    <div class="hero-vignette"></div>
+
+    <!-- Progress bar -->
+    <div class="hero-progress" style="width:0%"></div>
+
+    <!-- Text panel -->
+    <div class="hero-text-panel">
+      <div class="hero-label">Aura Black Roasters</div>
+      <h1 class="hero-headline">Born from the <em>finest beans</em></h1>
+      <div class="hero-divider"></div>
+      <p class="hero-sub">Single-origin. Ethically sourced. Unyielding quality.</p>
+      <a href="#products" class="hero-cta-btn">Explore Collection</a>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+
+    <!-- Frame counter -->
+    <div class="frame-counter">001 / 240</div>
+
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════
+     ABOUT SECTION
+════════════════════════════════════════════════════════════ -->
+<section class="about-section" id="about">
+
+  <div class="about-text">
+    <div class="section-label reveal">Our Story</div>
+    <h2 class="section-title reveal">We didn't set out to<br>make <em>great coffee</em>.<br>We set out to make<br>the only cup that matters.</h2>
+    <div class="gold-line reveal"></div>
+
+    <p class="reveal">
+      Aura Black Roasters was born from a single obsession: the pursuit of the <strong>perfect cup</strong>.
+      Founded in the foothills of the Andes, we sourced our first batch of micro-lot beans by hand,
+      working directly with farmers who have been cultivating excellence for generations.
+    </p>
+    <p class="reveal">
+      Every varietal we select undergoes months of sensory evaluation before it reaches our roastery.
+      We believe that <strong>coffee is a living expression</strong> of soil, altitude, climate,
+      and the human hands that tend it — and we refuse to let that story be lost in the roast.
+    </p>
+
+    <div class="about-quote reveal">
+      <blockquote>"The best cup is the one that makes you stop — and just breathe."</blockquote>
+      <cite>— Founder, Aura Black Roasters</cite>
+    </div>
+  </div>
+
+  <div class="about-visual reveal-right">
+    <div class="about-stats-grid">
+      <div class="stat-card">
+        <div class="stat-num" data-target="18" data-suffix="+">0+</div>
+        <span class="stat-label">Origins Sourced</span>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" data-target="2400" data-suffix="m">0m</div>
+        <span class="stat-label">Avg. Altitude</span>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" data-target="97" data-suffix="%">0%</div>
+        <span class="stat-label">Direct Trade</span>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" data-target="12">0</div>
+        <span class="stat-label">Years of Craft</span>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- ════════════════════════════════════════════════════════════
+     PRODUCTS SECTION
+════════════════════════════════════════════════════════════ -->
+<section class="products-section" id="products">
+  <div class="products-header">
+    <div class="section-label reveal">Our Collection</div>
+    <h2 class="section-title reveal">Curated for the<br><em>discerning palate</em></h2>
+    <div class="gold-line reveal"></div>
+  </div>
+
+  <div class="products-grid">
+
+    <div class="product-card reveal">
+      <div class="product-badge">Signature</div>
+      <span class="product-icon">☕</span>
+      <h3 class="product-name">Obsidian Blend</h3>
+      <div class="product-origin">Ethiopia · Guatemala · Sumatra</div>
+      <p class="product-desc">Our house flagship — a symphony of deep chocolate, roasted fig, and a whisper of cedar smoke. Designed to be extraordinary at any brew method.</p>
+      <div class="product-notes">
+        <span>Dark Chocolate</span>
+        <span>Dried Fig</span>
+        <span>Cedar</span>
+      </div>
+      <div class="product-price">$42 / 250g</div>
+      <a href="#order" class="product-btn">Add to Order →</a>
+    </div>
+
+    <div class="product-card reveal">
+      <div class="product-badge">Single Origin</div>
+      <span class="product-icon">🫘</span>
+      <h3 class="product-name">Yirgacheffe Reserve</h3>
+      <div class="product-origin">Ethiopia — Gedeo Zone, 1,900m</div>
+      <p class="product-desc">A luminous natural-process Ethiopian with explosive floral aromatics, ripe blueberry, and a jasmine finish so clean it borders on spiritual.</p>
+      <div class="product-notes">
+        <span>Blueberry</span>
+        <span>Jasmine</span>
+        <span>Honey</span>
+      </div>
+      <div class="product-price">$58 / 250g</div>
+      <a href="#order" class="product-btn">Add to Order →</a>
+    </div>
+
+    <div class="product-card reveal">
+      <div class="product-badge">Limited</div>
+      <span class="product-icon">✨</span>
+      <h3 class="product-name">Gesha No. 7</h3>
+      <div class="product-origin">Panama — Boquete, 1,800m</div>
+      <p class="product-desc">Only 40kg produced. Washed Gesha from a legendary micro-farm, delivering bergamot, stone fruit, and an impossibly silky mouthfeel. Reserved for the devoted.</p>
+      <div class="product-notes">
+        <span>Bergamot</span>
+        <span>Peach</span>
+        <span>Silk</span>
+      </div>
+      <div class="product-price">$120 / 100g</div>
+      <a href="#order" class="product-btn">Reserve Yours →</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════════
+     PROCESS SECTION
+════════════════════════════════════════════════════════════ -->
+<section class="process-section" id="process">
+  <div class="process-inner">
+
+    <div>
+      <div class="section-label reveal">The Craft</div>
+      <h2 class="section-title reveal">From<br><em>cherry to cup</em>,<br>nothing is<br>left to chance</h2>
+      <div class="gold-line reveal"></div>
+      <p class="reveal" style="font-size:0.78rem;line-height:2;color:var(--cream-dim);margin-top:1rem;">
+        Our five-stage process transforms raw potential into liquid excellence.
+        Each step is guided by data, intuition, and a refusal to compromise.
+      </p>
+
+      <div class="process-steps">
+        <div class="process-step reveal">
+          <div class="step-num">01</div>
+          <div class="step-content">
+            <h4>Sourcing &amp; Selection</h4>
+            <p>We travel to origin twice yearly, tasting hundreds of lots to select fewer than 20. Direct relationships, fair premiums, shared futures.</p>
+          </div>
+        </div>
+        <div class="process-step reveal">
+          <div class="step-num">02</div>
+          <div class="step-content">
+            <h4>Green Analysis</h4>
+            <p>Every bag is moisture-tested, density-sorted, and screen-sized before a single bean enters our roastery. Consistency starts here.</p>
+          </div>
+        </div>
+        <div class="process-step reveal">
+          <div class="step-num">03</div>
+          <div class="step-content">
+            <h4>Precision Roasting</h4>
+            <p>Our Loring roasters are profiled per-origin. We track RoR, charge weight, and development time to the second. No two origins are alike.</p>
+          </div>
+        </div>
+        <div class="process-step reveal">
+          <div class="step-num">04</div>
+          <div class="step-content">
+            <h4>Cupping &amp; Approval</h4>
+            <p>Every roast is cupped blind by our panel before release. Below 87 points? It goes back to the drawing board, not to you.</p>
+          </div>
+        </div>
+        <div class="process-step reveal">
+          <div class="step-num">05</div>
+          <div class="step-content">
+            <h4>Sealed &amp; Dispatched</h4>
+            <p>Nitrogen-flushed, valve-sealed, and shipped within 48 hours of roasting. Because freshness isn't optional — it's the whole point.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="section-label reveal" style="margin-bottom:2rem">Our Values</div>
+      <div class="brand-values">
+        <div class="value-card reveal">
+          <span class="value-icon">🌱</span>
+          <div class="value-title">Regenerative</div>
+          <p class="value-text">We partner only with farms committed to soil health, biodiversity, and carbon sequestration practices.</p>
+        </div>
+        <div class="value-card reveal">
+          <span class="value-icon">🤝</span>
+          <div class="value-title">Direct Trade</div>
+          <p class="value-text">100% of our coffees are purchased directly from producers — no middlemen, no compromises on farmer welfare.</p>
+        </div>
+        <div class="value-card reveal">
+          <span class="value-icon">🔬</span>
+          <div class="value-title">Science-Led</div>
+          <p class="value-text">Every roast curve is logged, replicated, and refined using data from over 3,000 batches and counting.</p>
+        </div>
+        <div class="value-card reveal">
+          <span class="value-icon">♾️</span>
+          <div class="value-title">Zero-Waste</div>
+          <p class="value-text">Chaff becomes compost. Packaging is fully compostable. Our roastery runs on 100% renewable energy.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════════
+     MANIFESTO / COMPANY
+════════════════════════════════════════════════════════════ -->
+<section class="manifesto-section" id="company">
+  <div class="manifesto-bg-text">AURA</div>
+  <div class="manifesto-eyebrow reveal">The Aura Manifesto</div>
+  <blockquote class="manifesto-quote reveal">
+    "We believe a great cup of coffee is an act of <span>respect</span> —<br>
+    for the land, the farmer, the roaster, and the soul who drinks it."
+  </blockquote>
+  <p class="manifesto-author reveal">Aura Black Roasters — Since 2018</p>
+  <a href="#products" class="manifesto-cta reveal" id="order">Discover Our Collection</a>
+</section>
+
+<!-- ════════════════════════════════════════════════════════════
+     ORIGINS BAND
+════════════════════════════════════════════════════════════ -->
+<section id="origins">
+  <div style="padding:5rem 8% 2rem;background:var(--black-2);">
+    <div class="section-label reveal" style="text-align:center">Where We Source</div>
+    <h2 class="section-title reveal" style="text-align:center;margin-bottom:3rem">Four continents.<br><em>One obsession.</em></h2>
+  </div>
+  <div class="origins-band">
+    <div class="origin-item reveal">
+      <span class="origin-flag">🇪🇹</span>
+      <div class="origin-country">Ethiopia</div>
+      <div class="origin-region">Gedeo · Sidama · Guji</div>
+      <p class="origin-note">The birthplace of arabica. Floral, fruit-forward naturals and bright, citrus-laced washed lots from highland forests.</p>
+    </div>
+    <div class="origin-item reveal">
+      <span class="origin-flag">🇵🇦</span>
+      <div class="origin-country">Panama</div>
+      <div class="origin-region">Boquete · Volcán</div>
+      <p class="origin-note">Gesha country. Elegant, perfumed, and impossibly nuanced. The benchmark by which all specialty coffee is measured.</p>
+    </div>
+    <div class="origin-item reveal">
+      <span class="origin-flag">🇬🇹</span>
+      <div class="origin-country">Guatemala</div>
+      <div class="origin-region">Huehuetenango · Antigua</div>
+      <p class="origin-note">Volcanic mineral richness married to bright malic acidity. Our Guatemalan lots carry the soil's ancient memory.</p>
+    </div>
+    <div class="origin-item reveal">
+      <span class="origin-flag">🇮🇩</span>
+      <div class="origin-country">Sumatra</div>
+      <div class="origin-region">Mandheling · Gayo</div>
+      <p class="origin-note">Wet-hulled complexity. Earthy, syrupy body with dark fruit and cedar — the backbone of our Obsidian Blend.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════════════════════ -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a href="#" class="logo">
+        <span class="logo-main">Aura Black</span>
+        <span class="logo-sub">Roasters · Est. 2018</span>
+      </a>
+      <p class="footer-tagline">Crafted for the few who understand that great coffee is not a beverage — it's a philosophy.</p>
+      <div class="footer-social">
+        <a href="#" title="Instagram">&#8203;IG</a>
+        <a href="#" title="X / Twitter">&#8203;X</a>
+        <a href="#" title="Pinterest">&#8203;PT</a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h5>Explore</h5>
+      <ul>
+        <li><a href="#products">Our Collection</a></li>
+        <li><a href="#about">Our Story</a></li>
+        <li><a href="#process">The Craft</a></li>
+        <li><a href="#origins">Origins Map</a></li>
+        <li><a href="#company">Manifesto</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h5>Order</h5>
+      <ul>
+        <li><a href="#">Whole Bean</a></li>
+        <li><a href="#">Ground to Order</a></li>
+        <li><a href="#">Subscription</a></li>
+        <li><a href="#">Gift Sets</a></li>
+        <li><a href="#">Trade &amp; Wholesale</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h5>Rare Releases</h5>
+      <p style="font-size:0.7rem;line-height:1.8;color:var(--cream-dim);margin-bottom:1rem;">Join our waitlist for limited micro-lots and seasonal releases.</p>
+      <div class="footer-newsletter">
+        <input type="email" placeholder="your@email.com" />
+        <button>→</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p class="footer-copy">© 2025 Aura Black Roasters. All rights reserved.</p>
+    <div class="footer-legal">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Use</a>
+      <a href="#">Shipping</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
